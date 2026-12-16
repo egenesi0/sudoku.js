@@ -300,3 +300,7 @@ This project follows the
 ## Changelog
 
 View changelog [HERE](CHANGELOG.md)
+
+## Development
+
+[Claude](https://claude.ai), Anthropic's AI assistant, is used to assist in the development of this project.
